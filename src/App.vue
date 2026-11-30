@@ -18,8 +18,8 @@ export default {
     if (process.env.NODE_ENV === "production") {
       script.push({
         defer: true,
-        src: "https://eu.umami.is/script.js",
-        "data-website-id": "798c1bad-cde7-40be-a68f-b7deb279119d",
+        src: "/_i/c.js",
+        "data-website-id": "fed790a0-e633-4adb-9f4b-efb8e339047c",
       });
     }
     return {
